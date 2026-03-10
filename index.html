@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>박석현 | 웹 명함</title>
+    <meta
+      name="description"
+      content="박석현 — 국립공주대학교 지리학과 학생. 연락처 및 소개를 담은 웹 명함."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="wrap" aria-label="웹 명함">
+      <section class="card" aria-label="명함 카드">
+        <header class="top">
+          <div class="avatar">
+            <!-- 안경 없는 남자 대학생 캐릭터 (SVG) -->
+            <svg
+              viewBox="0 0 240 240"
+              width="180"
+              height="180"
+              role="img"
+              aria-label="남자 대학생 캐릭터 일러스트"
+            >
+              <defs>
+                <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#6ee7ff" stop-opacity="0.25" />
+                  <stop offset="1" stop-color="#a78bfa" stop-opacity="0.25" />
+                </linearGradient>
+                <linearGradient id="shirt" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0" stop-color="#60a5fa" />
+                  <stop offset="1" stop-color="#2563eb" />
+                </linearGradient>
+                <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="8" stdDeviation="10" flood-opacity="0.25" />
+                </filter>
+              </defs>
+
+              <circle cx="120" cy="120" r="104" fill="url(#bg)" />
+              <circle cx="120" cy="120" r="92" fill="rgba(255,255,255,0.06)" />
+
+              <!-- 목 -->
+              <path
+                d="M106 150c5 10 23 10 28 0v-16h-28z"
+                fill="#f2c9a0"
+                opacity="0.95"
+              />
+
+              <!-- 상의 -->
+              <path
+                d="M62 206c11-30 39-44 58-46h0c19 2 47 16 58 46"
+                fill="url(#shirt)"
+                filter="url(#soft)"
+              />
+              <path
+                d="M90 170c10 8 20 12 30 12s20-4 30-12"
+                fill="none"
+                stroke="rgba(255,255,255,0.35)"
+                stroke-width="4"
+                stroke-linecap="round"
+              />
+
+              <!-- 얼굴 -->
+              <path
+                d="M120 56c-34 0-62 26-62 62 0 44 28 72 62 72s62-28 62-72c0-36-28-62-62-62z"
+                fill="#f6d0aa"
+              />
+
+              <!-- 머리카락 -->
+              <path
+                d="M64 118c-4-44 26-72 56-72 27 0 50 16 56 40 4 15 2 30-2 41-7-20-19-20-30-22-15-3-25-14-45-14-18 0-25 12-35 13-10 1-16 4-20 14z"
+                fill="#1f2937"
+              />
+              <path
+                d="M80 78c8-12 22-20 40-20 22 0 40 10 50 28-14-10-30-12-44-10-20 3-31 1-46 2z"
+                fill="#111827"
+                opacity="0.9"
+              />
+
+              <!-- 눈/눈썹 (안경 없음) -->
+              <path
+                d="M86 112c10-9 22-9 32 0"
+                fill="none"
+                stroke="#111827"
+                stroke-width="6"
+                stroke-linecap="round"
+                opacity="0.7"
+              />
+              <path
+                d="M122 112c10-9 22-9 32 0"
+                fill="none"
+                stroke="#111827"
+                stroke-width="6"
+                stroke-linecap="round"
+                opacity="0.7"
+              />
+              <circle cx="102" cy="128" r="7" fill="#111827" />
+              <circle cx="138" cy="128" r="7" fill="#111827" />
+              <circle cx="100" cy="126" r="2.5" fill="#ffffff" opacity="0.9" />
+              <circle cx="136" cy="126" r="2.5" fill="#ffffff" opacity="0.9" />
+
+              <!-- 코 -->
+              <path
+                d="M120 130c-2 9-6 15-12 18 8 3 16 3 24 0-6-3-10-9-12-18z"
+                fill="rgba(17,24,39,0.12)"
+              />
+
+              <!-- 입 -->
+              <path
+                d="M104 160c10 9 22 9 32 0"
+                fill="none"
+                stroke="#7c2d12"
+                stroke-width="5"
+                stroke-linecap="round"
+                opacity="0.75"
+              />
+
+              <!-- 볼 -->
+              <circle cx="84" cy="150" r="10" fill="#fb7185" opacity="0.15" />
+              <circle cx="156" cy="150" r="10" fill="#fb7185" opacity="0.15" />
+            </svg>
+          </div>
+
+          <div class="who">
+            <p class="kicker">WEB CARD</p>
+            <h1 class="name">박석현</h1>
+            <p class="role">국립공주대학교 지리학과 학생</p>
+            <p class="one">
+              지리로 세상을 탐구하며, 데이터를 바탕으로 더 나은 결정을 돕고 싶습니다.
+            </p>
+          </div>
+        </header>
+
+        <div class="actions" aria-label="연락 및 기능">
+          <a class="btn primary" href="mailto:sukhyeon0572@gmail.com" data-action="email">
+            이메일 보내기
+          </a>
+          <a class="btn" href="tel:+821035530572" data-action="call">전화하기</a>
+          <button class="btn" type="button" data-copy="sukhyeon0572@gmail.com">
+            이메일 복사
+          </button>
+          <button class="btn" type="button" data-copy="010-3553-0572">전화번호 복사</button>
+          <button class="btn" type="button" data-vcard>vCard 다운로드</button>
+        </div>
+
+        <footer class="meta">
+          <button class="link" type="button" data-theme>
+            테마 전환
+          </button>
+          <span class="dot" aria-hidden="true">•</span>
+          <span class="muted">
+            <span id="year"></span> © 박석현
+          </span>
+        </footer>
+      </section>
+
+      <div class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
